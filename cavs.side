@@ -357,6 +357,32 @@
       "targets": [],
       "value": "${uuid}"
     }, {
+      "id": "6bb2bee8-7d30-408a-992c-697ec37453df",
+      "comment": "",
+      "command": "click",
+      "target": "name=batchNo",
+      "targets": [
+        ["name=batchNo", "name"],
+        ["css=td:nth-child(3) > .form-control", "css:finder"],
+        ["xpath=//input[@name='batchNo']", "xpath:attributes"],
+        ["xpath=//div[@id='controlled-tab-example-tabpane-2']/div/div/div/div/div[2]/div/table/tbody/tr/td[3]/input", "xpath:idRelative"],
+        ["xpath=//td[3]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "9e8d46c0-5f50-4c74-8d51-817bd32b0c0e",
+      "comment": "",
+      "command": "type",
+      "target": "name=batchNo",
+      "targets": [
+        ["name=batchNo", "name"],
+        ["css=td:nth-child(3) > .form-control", "css:finder"],
+        ["xpath=//input[@name='batchNo']", "xpath:attributes"],
+        ["xpath=//div[@id='controlled-tab-example-tabpane-2']/div/div/div/div/div[2]/div/table/tbody/tr/td[3]/input", "xpath:idRelative"],
+        ["xpath=//td[3]/input", "xpath:position"]
+      ],
+      "value": "999"
+    }, {
       "id": "fbe70096-e7f3-4eaa-aa9b-565ccb032805",
       "comment": "",
       "command": "",
