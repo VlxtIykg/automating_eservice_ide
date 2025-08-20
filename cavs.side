@@ -1,0 +1,392 @@
+{
+  "id": "71c315ab-e856-4a36-8ad9-fad6410e1e53",
+  "version": "2.0",
+  "name": "sample default details",
+  "url": "https://avs-eservices-uat.nparks.gov.sg/eservices/payments",
+  "tests": [{
+    "id": "cfa26e67-ac9c-424a-b1d2-b6d99f37bed8",
+    "name": "Create lab CAVS",
+    "commands": [{
+      "id": "14d18a11-89e9-42b6-8a4c-b33c052ab5c4",
+      "comment": "",
+      "command": "open",
+      "target": "https://shortunique.id/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a57d57b4-f7be-4a04-8a2d-94553466513d",
+      "comment": "",
+      "command": "//setWindowSize",
+      "target": "1920x1080",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "688fbb22-649c-47e6-bca2-a579327022c6",
+      "comment": "",
+      "command": "type",
+      "target": "id=uuidLen",
+      "targets": [],
+      "value": "4"
+    }, {
+      "id": "2c069194-c92c-47ad-816c-46fc146bf4f3",
+      "comment": "",
+      "command": "click",
+      "target": "id=genRandom",
+      "targets": [
+        ["id=genRandom", "id"],
+        ["css=#genRandom", "css:finder"],
+        ["xpath=//button[@id='genRandom']", "xpath:attributes"],
+        ["xpath=//button", "xpath:position"],
+        ["xpath=//button[contains(.,'Generate Random Short UUID')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "7e5a4a27-ab6b-43a8-bc7e-41b347e369c6",
+      "comment": "",
+      "command": "storeText",
+      "target": "xpath=//span[@id='randomResult']",
+      "targets": [],
+      "value": "uuid"
+    }, {
+      "id": "338e07de-adc6-4ab5-90cc-0ef0904fa6e4",
+      "comment": "",
+      "command": "echo",
+      "target": "${uuid}",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "035e9f2a-f550-4502-bbcc-e16a2a89f94b",
+      "comment": "",
+      "command": "open",
+      "target": "https://avs-eservices-uat.nparks.gov.sg/eservices/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "f8a33dad-3996-4c6f-97d7-440c98f30ee2",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Submit Laboratory Application",
+      "targets": [
+        ["linkText=Submit Laboratory Application", "linkText"],
+        ["css=.col-lg-4:nth-child(5) li:nth-child(1) > a", "css:finder"],
+        ["xpath=//a[contains(text(),'Submit Laboratory Application')]", "xpath:link"],
+        ["xpath=//div[@id='root']/div/div[2]/div/div/div[5]/div/div/ul/li/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, '/eservices/choose-application')]", "xpath:href"],
+        ["xpath=//div[5]/div/div/ul/li/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Submit Laboratory Application')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "e18b4676-936b-4e95-b69d-c299d78b0956",
+      "comment": "",
+      "command": "select",
+      "target": "id=selectedType",
+      "targets": [],
+      "value": "label=CAVS Laboratory Services"
+    }, {
+      "id": "1fee7f1b-62cc-4ca0-80d6-6cedd8518fac",
+      "comment": "",
+      "command": "click",
+      "target": "css=.checkbox-container",
+      "targets": [
+        ["css=.checkbox-container", "css:finder"],
+        ["xpath=//div[@id='step-1']/div/div/div/div[2]/form/div[3]/div/div", "xpath:idRelative"],
+        ["xpath=//form/div[3]/div/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "9522518d-826c-4d8a-bc1d-b7a00eb66bb5",
+      "comment": "",
+      "command": "click",
+      "target": "css=div:nth-child(32)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "7baa7db0-f504-4636-b945-64b67be5587a",
+      "comment": "",
+      "command": "check",
+      "target": "css=#flexCheckDefault",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "f347ed9f-7f96-4261-a5d4-fc5c304d61d2",
+      "comment": "",
+      "command": "doubleClickAt",
+      "target": "css=#flexCheckDefault",
+      "targets": [],
+      "value": "20,20"
+    }, {
+      "id": "f929934b-a83d-4368-a100-378dde9adc8b",
+      "comment": "",
+      "command": "click",
+      "target": "css=.btn-primary:nth-child(1)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "f1141d8f-504e-42d6-8598-4a842ec672d1",
+      "comment": "",
+      "command": "click",
+      "target": "css=option:nth-child(2)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "6c02d112-ec9a-41b6-8984-b866579a5b0e",
+      "comment": "",
+      "command": "click",
+      "target": "css=.btn-primary",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "fd0583e3-665b-4a2e-b542-0ca92d20ec6d",
+      "comment": "",
+      "command": "waitForElementPresent",
+      "target": "linkText=Edit",
+      "targets": [
+        ["linkText=Edit", "linkText"],
+        ["css=.edit-icon", "css:finder"],
+        ["xpath=//a[contains(text(),'Edit')]", "xpath:link"],
+        ["xpath=//div[@id='step-1']/div/div/div/div/a", "xpath:idRelative"],
+        ["xpath=(//a[contains(@href, '#')])[4]", "xpath:href"],
+        ["xpath=//div/div[3]/div/div/div/div/a", "xpath:position"],
+        ["xpath=//a[contains(.,' Edit')]", "xpath:innerText"]
+      ],
+      "value": "15000"
+    }, {
+      "id": "02f9c9d8-c627-4a2d-85ff-0e411e27c4ab",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Edit",
+      "targets": [
+        ["linkText=Edit", "linkText"],
+        ["css=.edit-icon", "css:finder"],
+        ["xpath=//a[contains(text(),'Edit')]", "xpath:link"],
+        ["xpath=//div[@id='step-1']/div/div/div/div/a", "xpath:idRelative"],
+        ["xpath=(//a[contains(@href, '#')])[4]", "xpath:href"],
+        ["xpath=//div[3]/div/div/div/div/a", "xpath:position"],
+        ["xpath=//a[contains(.,' Edit')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "c00cd0e2-aa45-42cc-83ad-3b7683c79853",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "linkText=Edit",
+      "targets": [
+        ["linkText=Edit", "linkText"],
+        ["css=.edit-icon", "css:finder"],
+        ["xpath=//a[contains(text(),'Edit')]", "xpath:link"],
+        ["xpath=//div[@id='step-1']/div/div/div/div/a", "xpath:idRelative"],
+        ["xpath=(//a[contains(@href, '#')])[4]", "xpath:href"],
+        ["xpath=//div[3]/div/div/div/div/a", "xpath:position"],
+        ["xpath=//a[contains(.,' Edit')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "b4e58f59-99d9-4a63-9ee5-23bd773c0697",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "linkText=Edit",
+      "targets": [
+        ["linkText=Edit", "linkText"],
+        ["css=.edit-icon", "css:finder"],
+        ["xpath=//a[contains(text(),'Edit')]", "xpath:link"],
+        ["xpath=//div[@id='step-1']/div/div/div/div/a", "xpath:idRelative"],
+        ["xpath=(//a[contains(@href, '#')])[4]", "xpath:href"],
+        ["xpath=//div[3]/div/div/div/div/a", "xpath:position"],
+        ["xpath=//a[contains(.,' Edit')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "52e28d0a-3e1c-4e2c-aa9d-3da85e3f20d8",
+      "comment": "",
+      "command": "click",
+      "target": "css=.col-sm-7 option:nth-child(4)",
+      "targets": [
+        ["css=.col-sm-7 option:nth-child(4)", "css:finder"],
+        ["xpath=//option[@value='Miss']", "xpath:attributes"],
+        ["xpath=//div[2]/select/option[4]", "xpath:position"],
+        ["xpath=//option[contains(.,'Miss')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "3e317749-ea2e-42c3-a352-bf53d79b706e",
+      "comment": "",
+      "command": "select",
+      "target": "name=salutation",
+      "targets": [],
+      "value": "label=Miss"
+    }, {
+      "id": "55ca14c2-1761-47ff-a869-5cf90ab5f3c1",
+      "comment": "",
+      "command": "click",
+      "target": "css=.btn-primary:nth-child(2)",
+      "targets": [
+        ["css=.btn-primary:nth-child(2)", "css:finder"],
+        ["xpath=(//button[@type='button'])[8]", "xpath:attributes"],
+        ["xpath=//div[4]/div/div/div[3]/button[2]", "xpath:position"],
+        ["xpath=//button[contains(.,'Update')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "284be7e7-2048-4354-a4ee-72ae49355236",
+      "comment": "",
+      "command": "select",
+      "target": "name=purposeOfTest",
+      "targets": [],
+      "value": "label=Clinical"
+    }, {
+      "id": "94a48ba7-7399-4be0-9816-1f21870b1bd5",
+      "comment": "",
+      "command": "click",
+      "target": "css=.col-lg-6 > .form-select > option:nth-child(2)",
+      "targets": [
+        ["css=.col-lg-6 > .form-select > option:nth-child(2)", "css:finder"],
+        ["xpath=//option[@value='2']", "xpath:attributes"],
+        ["xpath=//div[@id='controlled-tab-example-tabpane-1']/div/div[2]/div/div/div/div/div[2]/select/option[2]", "xpath:idRelative"],
+        ["xpath=//option[2]", "xpath:position"],
+        ["xpath=//option[contains(.,'Clinical')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "da72d30e-57ea-4d5e-8b74-38e96efcd3a4",
+      "comment": "",
+      "command": "waitForElementEditable",
+      "target": "id=sampledBy",
+      "targets": [
+        ["id=marking", "id"],
+        ["name=marking", "name"],
+        ["css=#marking", "css:finder"],
+        ["xpath=//input[@id='marking']", "xpath:attributes"],
+        ["xpath=//div[@id='uncontrolled-tab-example-tabpane-1']/div/div/div/div[2]/div/table/tbody/tr[3]/td/div/div/input", "xpath:idRelative"],
+        ["xpath=//td/div/div/input", "xpath:position"]
+      ],
+      "value": "15000"
+    }, {
+      "id": "df8ab4a0-2481-42c9-bc24-e957cd6963c8",
+      "comment": "",
+      "command": "click",
+      "target": "id=sampledBy",
+      "targets": [
+        ["id=sampledBy", "id"],
+        ["name=sampledBy", "name"],
+        ["css=#sampledBy", "css:finder"],
+        ["xpath=//input[@id='sampledBy']", "xpath:attributes"],
+        ["xpath=//div[@id='controlled-tab-example-tabpane-1']/div/div[2]/div[2]/div/div[2]/input", "xpath:idRelative"],
+        ["xpath=//div[2]/div[2]/div/div[2]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "56a48951-a0b9-4099-9338-27fcc9d77134",
+      "comment": "",
+      "command": "type",
+      "target": "id=sampledBy",
+      "targets": [],
+      "value": "${uuid}"
+    }, {
+      "id": "b7b42551-8984-43bf-a532-47d3c1a47671",
+      "comment": "",
+      "command": "click",
+      "target": "name=samplingFromDate",
+      "targets": [
+        ["name=samplingFromDate", "name"],
+        ["css=.mt-2:nth-child(2) > .form-control:nth-child(1)", "css:finder"],
+        ["xpath=//input[@name='samplingFromDate']", "xpath:attributes"],
+        ["xpath=//div[@id='controlled-tab-example-tabpane-1']/div/div[2]/div/div[2]/div[5]/div/div[2]/input", "xpath:idRelative"],
+        ["xpath=//div[5]/div/div[2]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "6b4134ce-6431-47e1-a915-6fbe1299d663",
+      "comment": "",
+      "command": "type",
+      "target": "name=samplingFromDate",
+      "targets": [],
+      "value": "2025-08-06T13:13"
+    }, {
+      "id": "86643b18-faef-42dd-b90b-b28d9ec4c147",
+      "comment": "",
+      "command": "click",
+      "target": "name=samplingToDate",
+      "targets": [
+        ["name=samplingFromDate", "name"],
+        ["css=.mt-2:nth-child(2) > .form-control:nth-child(1)", "css:finder"],
+        ["xpath=//input[@name='samplingFromDate']", "xpath:attributes"],
+        ["xpath=//div[@id='controlled-tab-example-tabpane-1']/div/div[2]/div/div[2]/div[5]/div/div[2]/input", "xpath:idRelative"],
+        ["xpath=//div[5]/div/div[2]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "d3c3e642-ad8c-44ea-99de-461c974e5c6d",
+      "comment": "",
+      "command": "type",
+      "target": "name=samplingToDate",
+      "targets": [],
+      "value": "2025-08-06T13:13"
+    }, {
+      "id": "e9a7a8e4-b974-4f02-839b-6947fca5cf3e",
+      "comment": "",
+      "command": "click",
+      "target": "id=controlled-tab-example-tab-2",
+      "targets": [
+        ["id=controlled-tab-example-tab-2", "id"],
+        ["css=#controlled-tab-example-tab-2", "css:finder"],
+        ["xpath=//button[@id='controlled-tab-example-tab-2']", "xpath:attributes"],
+        ["xpath=//ul[@id='controlled-tab-example']/li[2]/button", "xpath:idRelative"],
+        ["xpath=//div/ul/li[2]/button", "xpath:position"],
+        ["xpath=//button[contains(.,'Samples & Tests')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "9656f574-832c-4129-aeea-74e66c9d83ba",
+      "comment": "",
+      "command": "click",
+      "target": "name=sampleMarking",
+      "targets": [
+        ["name=sampleMarking", "name"],
+        ["css=td:nth-child(1) > .form-control", "css:finder"],
+        ["xpath=//input[@name='sampleMarking']", "xpath:attributes"],
+        ["xpath=//div[@id='controlled-tab-example-tabpane-2']/div/div/div/div/div[2]/div/table/tbody/tr/td/input", "xpath:idRelative"],
+        ["xpath=//td/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "957e670e-bc35-48e5-94e4-39ea8787317c",
+      "comment": "",
+      "command": "type",
+      "target": "name=sampleMarking",
+      "targets": [],
+      "value": "${uuid}"
+    }, {
+      "id": "fbe70096-e7f3-4eaa-aa9b-565ccb032805",
+      "comment": "",
+      "command": "",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "4bf09b0b-4f6b-4aac-8d0e-f70952b92fd4",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": []
+  }, {
+    "id": "26caf467-4b75-45ff-a2da-6618aa46caa9",
+    "name": "Payment",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": []
+  }, {
+    "id": "5be5c715-2829-426d-96c1-0e97dfb55feb",
+    "name": "Create lab",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": []
+  }],
+  "urls": ["https://avs-eservices-uat.nparks.gov.sg/", "https://shortunique.id/", "https://m2avs-uat.crm20.dynamics.com/main.aspx?appid=95f06f08-779a-ef11-8a6a-00224857b020&cmdbar=true&forceUCI=1&pagetype=entitylist&etn=nparks_labapplication&viewid=04100cec-1b4e-45cf-9157-80c8b990c25a&viewType=1039", "https://m2avs-uat.crm20.dynamics.com/main.aspx?appid=95f06f08-779a-ef11-8a6a-00224857b020&pagetype=entityrecord&etn=nparks_labapplication&id=6517b378-ab72-f011-b4cd-000d3a09b7a2", "https://avs-eservices-uat.nparks.gov.sg/eservices/payments", "https://m2avs-uat.crm20.dynamics.com/main.aspx?appid=95f06f08-779a-ef11-8a6a-00224857b020&cmdbar=true&newWindow=true&pagetype=entitylist&etn=nparks_labapplication&viewid=04100cec-1b4e-45cf-9157-80c8b990c25a&viewType=1039"],
+  "plugins": []
+}
